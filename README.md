@@ -133,3 +133,25 @@ Omit `REACT_APP_STATIC_SITE` (or set it to anything other than `true`), run the 
 - Root: `README.md`, `install:frontend`, `build:static`, `start:website:static`, `start:admin:static`.
 
 The `backend/` and `dummy-backend/` folders are **unchanged** and optional; they are not required to run or build the static demo.
+
+---
+
+## Push this project to GitHub ([prazjay](https://github.com/prazjay))
+
+This folder is a **Git** repo with an initial commit (no `node_modules` or `build/` folders are tracked).
+
+1. Sign in at [github.com](https://github.com/) as **prazjay**.
+2. **New repository** → choose a name (example: `abstracted-technologies`) → **Public** → create it **without** adding a README, `.gitignore`, or license (empty repo).
+3. In PowerShell or Git Bash, from the project root:
+
+```bash
+cd "c:\ABSTRACTED TECHNOLOGIES\abstracted-technologies"
+git remote add origin https://github.com/prazjay/YOUR-REPO-NAME.git
+git push -u origin main
+```
+
+Replace `YOUR-REPO-NAME` with the exact name you created (e.g. `abstracted-technologies`).
+
+If Git asks you to log in, use a [Personal Access Token](https://github.com/settings/tokens) as the password (HTTPS), or set up [SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) and use `git@github.com:prazjay/YOUR-REPO-NAME.git` instead.
+
+**GitHub Desktop:** File → Add local repository → choose this folder → Publish repository → pick owner **prazjay** and name.
