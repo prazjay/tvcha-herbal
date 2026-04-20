@@ -1,0 +1,155 @@
+{
+  "heroPosters": [
+    {
+      "_id": "hp-1",
+      "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=1200&h=675&fit=crop",
+      "linkedProductId": "static-p1",
+      "title": "Natural skincare",
+      "cta": "Shop now",
+      "active": true,
+      "order": 0
+    },
+    {
+      "_id": "hp-2",
+      "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024e?w=1200&h=675&fit=crop",
+      "linkedProductId": "static-p2",
+      "title": "Herbal glow",
+      "cta": "Explore",
+      "active": true,
+      "order": 1
+    }
+  ],
+  "faqsByProductId": {
+    "static-p1": [
+      {
+        "_id": "faq-p1-1",
+        "question": "Is this suitable for daily use?",
+        "answer": "Yes — formulated for gentle daily use on normal to combination skin.",
+        "order": 1
+      }
+    ]
+  },
+  "products": [
+    {
+      "_id": "static-p1",
+      "title": "Neem & Tulsi Face Wash",
+      "description": "A refreshing herbal face wash with neem and tulsi extracts to cleanse without stripping.",
+      "brand": "Tvacha Herbal",
+      "category": "Face Care",
+      "price": 349,
+      "discountPrice": 299,
+      "stock": 120,
+      "images": [
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800&h=800&fit=crop"
+      ],
+      "tags": ["cleanser", "herbal", "daily"],
+      "ratings": 4.6,
+      "reviews": [
+        {
+          "_id": "rev-p1-1",
+          "user": { "_id": "u-demo-1", "name": "Priya", "email": "priya@example.com" },
+          "comment": "Love the fresh scent and how soft my skin feels.",
+          "rating": 5
+        }
+      ],
+      "createdBy": null,
+      "createdAt": "2025-01-10T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z"
+    },
+    {
+      "_id": "static-p2",
+      "title": "Rose & Aloe Hydrating Gel",
+      "description": "Lightweight gel moisturizer with rose water and aloe for calm, hydrated skin.",
+      "brand": "Tvacha Herbal",
+      "category": "Moisturizers",
+      "price": 499,
+      "discountPrice": null,
+      "stock": 45,
+      "images": [
+        "https://images.unsplash.com/photo-1608248597279-f99d160bfe2c?w=800&h=800&fit=crop"
+      ],
+      "tags": ["hydrating", "rose", "sensitive"],
+      "ratings": 4.4,
+      "reviews": [],
+      "createdBy": null,
+      "createdAt": "2025-01-12T10:00:00.000Z",
+      "updatedAt": "2025-02-02T10:00:00.000Z"
+    },
+    {
+      "_id": "static-p3",
+      "title": "Turmeric Brightening Serum",
+      "description": "Concentrated serum with turmeric and vitamin C derivatives for a radiant look.",
+      "brand": "Tvacha Herbal",
+      "category": "Serums",
+      "price": 799,
+      "discountPrice": 649,
+      "stock": 8,
+      "images": [
+        "https://images.unsplash.com/photo-1617897903246-719242758050?w=800&h=800&fit=crop"
+      ],
+      "tags": ["brightening", "serum", "night"],
+      "ratings": 4.8,
+      "reviews": [],
+      "createdBy": null,
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "updatedAt": "2025-02-03T10:00:00.000Z"
+    },
+    {
+      "_id": "static-p4",
+      "title": "Coconut Hair Oil",
+      "description": "Cold-pressed coconut oil blend with amla for stronger, shinier hair.",
+      "brand": "Tvacha Herbal",
+      "category": "Hair Care",
+      "price": 279,
+      "discountPrice": 249,
+      "stock": 200,
+      "images": [
+        "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=800&h=800&fit=crop"
+      ],
+      "tags": ["hair", "oil", "coconut"],
+      "ratings": 4.5,
+      "reviews": [],
+      "createdBy": null,
+      "createdAt": "2025-01-18T10:00:00.000Z",
+      "updatedAt": "2025-02-04T10:00:00.000Z"
+    },
+    {
+      "_id": "static-p5",
+      "title": "Sandalwood Body Lotion",
+      "description": "Rich body lotion with sandalwood and shea butter for long-lasting moisture.",
+      "brand": "Tvacha Herbal",
+      "category": "Body Care",
+      "price": 399,
+      "discountPrice": null,
+      "stock": 60,
+      "images": [
+        "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&h=800&fit=crop"
+      ],
+      "tags": ["body", "lotion", "sandalwood"],
+      "ratings": 4.3,
+      "reviews": [],
+      "createdBy": null,
+      "createdAt": "2025-01-20T10:00:00.000Z",
+      "updatedAt": "2025-02-05T10:00:00.000Z"
+    },
+    {
+      "_id": "static-p6",
+      "title": "Lavender Calm Night Cream",
+      "description": "Night cream with lavender essential oil to soothe skin before sleep.",
+      "brand": "Tvacha Herbal",
+      "category": "Moisturizers",
+      "price": 549,
+      "discountPrice": 499,
+      "stock": 22,
+      "images": [
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b87?w=800&h=800&fit=crop"
+      ],
+      "tags": ["night", "lavender", "calm"],
+      "ratings": 4.7,
+      "reviews": [],
+      "createdBy": null,
+      "createdAt": "2025-01-22T10:00:00.000Z",
+      "updatedAt": "2025-02-06T10:00:00.000Z"
+    }
+  ]
+}

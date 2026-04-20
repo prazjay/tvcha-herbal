@@ -1,0 +1,33 @@
+{
+  "name": "abstracted-technologies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tvacha Herbal - Website + Admin (React CRA)",
+  "scripts": {
+    "install:frontend": "npm install && npm install --prefix tvachaherbal-website && npm install --prefix tvachaherbal-admin",
+    "install:all": "npm install && npm install --prefix tvachaherbal-website && npm install --prefix tvachaherbal-admin && npm install --prefix backend && npm install --prefix dummy-backend",
+    "install:backend": "npm install --prefix backend",
+    "install:dummy-backend": "npm install --prefix dummy-backend",
+    "dev": "npm run start:website",
+    "dev:website": "npm start --prefix tvachaherbal-website",
+    "dev:admin": "npm start --prefix tvachaherbal-admin",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:dummy-backend": "npm run dev --prefix dummy-backend",
+    "dev:all": "concurrently \"npm run dev:website\" \"npm run dev:admin\" \"npm run dev:backend\"",
+    "start": "npm run dev",
+    "start:website": "npm start --prefix tvachaherbal-website",
+    "start:admin": "npm start --prefix tvachaherbal-admin",
+    "start:both": "npm run dev:all",
+    "build": "npm run build --prefix tvachaherbal-website && npm run build --prefix tvachaherbal-admin",
+    "build:static": "npm run build:static --prefix tvachaherbal-website && npm run build:static --prefix tvachaherbal-admin",
+    "build:website": "npm run build --prefix tvachaherbal-website",
+    "build:admin": "npm run build --prefix tvachaherbal-admin",
+    "start:website:static": "npm run start:static --prefix tvachaherbal-website",
+    "start:admin:static": "npm run start:static --prefix tvachaherbal-admin",
+    "test": "npm run test --prefix tvachaherbal-website --if-present && npm run test --prefix tvachaherbal-admin --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.0"
+  }
+}

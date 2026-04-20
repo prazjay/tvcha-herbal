@@ -1,0 +1,5 @@
+/**
+ * Entry point for global styles.
+ * All app styling is centralized in styles/global.css.
+ */
+@import "./styles/global.css";

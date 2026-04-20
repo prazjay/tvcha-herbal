@@ -1,0 +1,8 @@
+# Customer site (static) — connect this Git repo on Netlify; these values apply automatically.
+
+[build]
+  publish = "tvachaherbal-website/build"
+  command = "npm install --prefix tvachaherbal-website && npm run build:static --prefix tvachaherbal-website"
+
+[build.environment]
+  NODE_VERSION = "20"
