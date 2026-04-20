@@ -76,11 +76,13 @@ Pick one host (all work with the static build; no backend required).
 
 ### Option B — Vercel
 
+**Recommended (customer site only):** import the repo, set **Root Directory** to `tvachaherbal-website`, **Build Command** `npm run build:static`, **Output Directory** `build`. No monorepo install issues.
+
+**If the Vercel project uses the repo root** (no Root Directory override): the root `package.json` includes a **`postinstall`** script so `npm install` also installs `tvachaherbal-website` and `tvachaherbal-admin` dependencies before `npm run build`. Without that, `react-scripts: command not found` can occur.
+
 1. Import the repo in [Vercel](https://vercel.com/).
-2. Set **Root Directory** to `tvachaherbal-website`.
-3. **Build Command:** `npm run build:static`  
-   **Output Directory:** `build`  
-4. Deploy. `vercel.json` in `tvachaherbal-website` rewrites client routes to `index.html`.
+2. Either use root directory + default **Build Command** `npm run build`, or use `tvachaherbal-website` as above.
+3. Deploy. `vercel.json` in `tvachaherbal-website` rewrites client routes to `index.html`.
 
 ### Option C — Cloudflare Pages
 
